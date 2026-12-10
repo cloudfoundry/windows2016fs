@@ -1,11 +1,11 @@
 
-HotFixID  InstalledOn           Description     InstalledBy                    
---------  -----------           -----------     -----------                    
-KB5137289 12/8/2026 12:00:00 AM Update          User Manager\ContainerAdmini...
-KB4486153 12/8/2026 12:00:00 AM Update          User Manager\ContainerAdmini...
-KB5134640 12/7/2026 12:00:00 AM Security Update                                
-KB5134639 12/7/2026 12:00:00 AM Security Update                                
+HotFixID  InstalledOn            Description     InstalledBy                   
+--------  -----------            -----------     -----------                   
+KB5137289 12/10/2026 12:00:00 AM Update          User Manager\ContainerAdmin...
+KB4486153 12/10/2026 12:00:00 AM Update          User Manager\ContainerAdmin...
+KB5143582 12/9/2026 12:00:00 AM  Security Update                               
+KB5134639 12/9/2026 12:00:00 AM  Security Update                               
 
 
-Image:cloudfoundry/windows2016fs:2019.0.217
+Image:cloudfoundry/windows2016fs:2019.0.218
 .NET Framework 4.8.4813.0
